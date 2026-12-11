@@ -1,0 +1,26 @@
+[project]
+name = "prove-mcp"
+version = "0.1.0"
+description = "MCP server de recibos Prove verificables para agentes"
+readme = "README.md"
+requires-python = "==3.14.10"
+
+dependencies = [
+  "mcp==2.3.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==8.3.4",
+  "ruff==0.12.11",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
