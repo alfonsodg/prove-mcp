@@ -41,3 +41,12 @@ green `verify ok=True` plus the final receipt hash.
 ## Repo
 
 `https://github.com/alfonsodg/prove-mcp` (public).
+
+## Checklist
+
+- [x] Public repo with code, tests, and demo.
+- [x] Project page copy (this file).
+- [x] Cover image (`docs/assets/cover.jpg`).
+- [x] Video script (`docs/VIDEO_SCRIPT.md`).
+- [ ] Recorded video (user, before 13 Dic 17:00 CET).
+- [ ] Submit on the LabLab page (user, same deadline).
