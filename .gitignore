@@ -14,6 +14,9 @@ tasks/
 tmp/
 _*/
 
+# Runtime local del demo
+data/
+
 # Python build cache
 __pycache__/
 .pytest_cache/
