@@ -20,7 +20,9 @@ def say(step: str, detail: str) -> None:
 
 async def main() -> int:
     shutil.rmtree("demo/data", ignore_errors=True)
-    params = StdioServerParameters(command="uv", args=["run", "python", "-m", "prove_mcp"])
+    params = StdioServerParameters(
+        command="uv", args=["run", "python", "-m", "prove_mcp"], env=dict(os.environ)
+    )
     async with stdio_client(params) as (read, write):
         async with ClientSession(read, write) as session:
             await session.initialize()
@@ -53,7 +55,9 @@ async def main() -> int:
 
             exported = await session.call_tool("prove_export", {})
             chain = json.loads(exported.content[0].text)["receipts"]
-            say("PROVE", f"recibo final hash={chain[-1]['hash'][:16]}...")
+            last = chain[-1]
+            say("PROVE", f"firmante {last['agent']} pubkey={last['agent_pubkey'][:16]}...")
+            say("PROVE", f"recibo final hash={last['hash'][:16]}...")
     return 0
 
 
