@@ -11,4 +11,4 @@ build:
 	uv build
 
 demo:
-	uv run python -m prove_mcp --demo
+	uv run python demo/run.py

@@ -7,7 +7,7 @@ from prove_mcp.server import main as serve
 
 def main() -> int:
     if "--demo" in sys.argv:
-        print("prove-mcp demo: disponible tras el issue #4")
+        print("prove-mcp demo: usa `make demo`")
         return 0
     serve()
     return 0
