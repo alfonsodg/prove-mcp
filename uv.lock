@@ -317,6 +317,7 @@ name = "prove-mcp"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "cryptography" },
     { name = "mcp" },
 ]
 
@@ -327,7 +328,10 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "mcp", specifier = "==2.3.0" }]
+requires-dist = [
+    { name = "cryptography", specifier = "==51.0.1" },
+    { name = "mcp", specifier = "==2.3.0" },
+]
 
 [package.metadata.requires-dev]
 dev = [
